@@ -116,6 +116,12 @@ export const preguntasFrecuentes: Record<string, Pregunta[]> = {
   ],
   "mantenimiento": [
     {
+      pregunta: "¿Reparan riegos instalados por otra empresa?",
+      respuesta:
+        "Sí. Revisamos el sistema aunque no lo hayamos instalado nosotros: localizamos la falla, cambiamos la pieza dañada y probamos cada sector para que vuelva a regar parejo.",
+      enlace: { texto: "Fallas comunes del riego automático", href: "/blog/riego-automatico-no-funciona" },
+    },
+    {
       pregunta: "¿Qué incluye el mantenimiento de un jardín?",
       respuesta:
         "Corte y bordeado del césped, poda de plantas y cercos, desmalezado de canteros, retiro de restos y una revisión del sistema de riego para que todo siga funcionando bien.",

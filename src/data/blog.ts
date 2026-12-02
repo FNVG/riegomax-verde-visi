@@ -21,6 +21,7 @@ import blogInstalacionAspersor from "../assets/blog/instalacion-de-aspersor-emer
 import blogUnionCanos from "../assets/blog/union-de-canos-de-riego.jpg";
 import blogReflectorLed from "../assets/blog/reflector-led-de-exterior.jpg";
 import { articuloPrecioRiego } from "./articulos/cuanto-cuesta-instalar-riego-automatico";
+import { articuloFallasRiego } from "./articulos/riego-automatico-no-funciona";
 
 /**
  * Artículos del blog de Riegomax.
@@ -69,8 +70,11 @@ export type Articulo = {
 };
 
 export const articulos: Articulo[] = [
-  // Precio del riego automático (pasos 3 y 4 del SEO): está en su propio archivo por su largo
+  // Artículos del clúster de riego escritos en los pasos 3 y 4 del SEO (en src/data/articulos/)
+  // Precio del riego automático
   articuloPrecioRiego,
+  // Fallas del riego automático (búsquedas de reparación)
+  articuloFallasRiego,
 
   // ═════════════════════════ ARTÍCULOS SOBRE LOS DEMÁS SERVICIOS ═════════════════════════
 
@@ -1550,7 +1554,7 @@ export const articulos: Articulo[] = [
         titulo: "Servicios relacionados",
         items: [
           {
-            texto: "Sistemas de riego",
+            texto: "Instalación de sistemas de riego automático",
             detalle: "Instalación completa con programador, válvulas y sensor de lluvia.",
             href: "/servicios/sistemas-de-riego",
           },

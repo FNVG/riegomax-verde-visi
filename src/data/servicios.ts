@@ -10,6 +10,8 @@
 export type Foto = { src: string; alt: string };
 export type Video = { src: string; poster: string; titulo: string };
 
+export type Enlace = { texto: string; href: string };
+
 export type Seccion = {
   titulo: string;
   parrafos: string[];
@@ -17,7 +19,8 @@ export type Seccion = {
   foto?: Foto;
   video?: Video;
   /** Enlace a otra página relacionada (por ejemplo, de riego a tableros) */
-  enlace?: { texto: string; href: string };
+  /** Uno o varios enlaces al final de la sección (a otro servicio o a un artículo del blog). */
+  enlace?: Enlace | Enlace[];
 };
 
 export type Servicio = {
@@ -87,6 +90,7 @@ export const servicios: Servicio[] = [
           "Funciona solo, aunque no estés en casa",
           "Césped y plantas más sanos",
         ],
+        enlace: { texto: "Cómo funciona un riego automático y qué necesitás", href: "/blog/automatizacion-del-riego" },
       },
       {
         titulo: "Diseño por sectores",
@@ -121,7 +125,10 @@ export const servicios: Servicio[] = [
           "Muchas casas no tienen presión suficiente en la red para mover varios aspersores a la vez, o riegan con el agua de un tanque. En esos casos el sistema necesita una bomba.",
           "Elegimos la bomba según la cantidad de aspersores de cada sector y la conectamos al programador a través de un tablero eléctrico, para que arranque y corte sola junto con el riego. Así no tenés que encender nada a mano.",
         ],
-        enlace: { texto: "Ver instalación de bombas de agua", href: "/servicios/bombas-de-agua" },
+        enlace: [
+          { texto: "Ver instalación de bombas de agua", href: "/servicios/bombas-de-agua" },
+          { texto: "Qué revisar si la bomba del riego no arranca", href: "/blog/bomba-de-riego-no-arranca" },
+        ],
       },
       {
         titulo: "Programador, sensor de lluvia y Wifi",
@@ -135,10 +142,14 @@ export const servicios: Servicio[] = [
         titulo: "Reparación y ampliación de sistemas existentes",
         parrafos: [
           "Si ya tenés riego pero sumaste un cantero, cambiaste el diseño del jardín o hay un sector que queda seco, no hace falta rehacer todo. Agregamos aspersores, reubicamos los que quedaron mal ubicados y extendemos la cañería a las zonas nuevas.",
-          "Y si el riego dejó de funcionar bien, por ejemplo un aspersor que no sube, una pérdida de agua en el césped o una válvula que no abre, localizamos la falla y la reparamos.",
+          "Y si el riego dejó de funcionar bien, por ejemplo un aspersor que no sube, una pérdida de agua en el césped o una válvula que no abre, localizamos la falla y la reparamos, aunque el sistema lo haya instalado otra empresa.",
         ],
         foto: foto("sistemas-de-riego", "zanja-caneria-riego-jardin", "Zanja con cañería de riego junto al sector de estar del jardín"),
-        enlace: { texto: "Ver reparación y mantenimiento del riego", href: "/servicios/mantenimiento" },
+        enlace: [
+          { texto: "Ver reparación y mantenimiento del riego", href: "/servicios/mantenimiento" },
+          { texto: "Fallas comunes del riego automático y qué revisar", href: "/blog/riego-automatico-no-funciona" },
+          { texto: "Mantenimiento del riego: válvulas, filtros y aspersores", href: "/blog/mantener-filtros-y-valvulas" },
+        ],
       },
       {
         titulo: "Cuándo conviene instalar el riego",
@@ -328,9 +339,13 @@ export const servicios: Servicio[] = [
         titulo: "Reparación del riego",
         parrafos: [
           "Un aspersor roto, una pérdida en la cañería o una válvula que no abre hacen que un sector se seque o se encharque. Localizamos la falla, cambiamos la pieza dañada y probamos el sistema para que vuelva a regar parejo.",
+          "Reparamos sistemas de riego aunque los haya instalado otra empresa.",
         ],
         video: video("mantenimiento", "reparacion-sistema-de-riego", "Reparación de un sistema de riego"),
-        enlace: { texto: "Ver sistemas de riego", href: "/servicios/sistemas-de-riego" },
+        enlace: [
+          { texto: "Fallas comunes del riego automático y qué revisar", href: "/blog/riego-automatico-no-funciona" },
+          { texto: "Ver sistemas de riego", href: "/servicios/sistemas-de-riego" },
+        ],
       },
     ],
   },

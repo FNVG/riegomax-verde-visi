@@ -18,6 +18,8 @@ import { preguntasFrecuentes } from "@/data/preguntas";
  */
 function BloqueSeccion({ seccion, invertir }: { seccion: Seccion; invertir: boolean }) {
   const media = seccion.foto || seccion.video;
+  // Una sección puede tener uno o varios enlaces
+  const enlaces = seccion.enlace ? [seccion.enlace].flat() : [];
 
   return (
     <section className={media ? "grid items-start gap-8 md:grid-cols-5" : ""}>
@@ -43,14 +45,19 @@ function BloqueSeccion({ seccion, invertir }: { seccion: Seccion; invertir: bool
           </ul>
         )}
 
-        {seccion.enlace && (
-          <Link
-            to={seccion.enlace.href}
-            className="mt-5 inline-flex min-h-[44px] items-center gap-2 font-semibold text-primary hover:underline"
-          >
-            {seccion.enlace.texto}
-            <ArrowRight className="size-4" aria-hidden="true" />
-          </Link>
+        {enlaces.length > 0 && (
+          <div className="mt-5 flex flex-col items-start gap-1">
+            {enlaces.map((e) => (
+              <Link
+                key={e.href}
+                to={e.href}
+                className="inline-flex min-h-[44px] items-center gap-2 font-semibold text-primary hover:underline"
+              >
+                {e.texto}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
         )}
       </div>
 
