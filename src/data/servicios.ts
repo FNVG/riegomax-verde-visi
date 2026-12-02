@@ -72,7 +72,7 @@ export const servicios: Servicio[] = [
     portada: "/servicios/sistemas-de-riego/instalacion-caneria-riego-zanja-cesped.jpg",
     intro: [
       "Si en verano el césped se seca en algunos sectores y se encharca en otros, o pasás las tardes con la manguera en la mano, un sistema de riego automático lo resuelve: riega solo, a la hora indicada, con la cantidad justa de agua y en el lugar correcto, aunque estés de viaje.",
-      "En Riegomax diseñamos e instalamos sistemas de riego por aspersión para el césped y por goteo para canteros y huertas, en casas, quintas y barrios de Moreno y la zona oeste. Nos ocupamos de todo: el diseño por sectores, la cañería, las válvulas, la bomba si hace falta y la programación final.",
+      "En Riegomax diseñamos e instalamos sistemas de riego por aspersión para el césped y por goteo para canteros y huertas, en casas, quintas y barrios de Moreno y la zona oeste. Nos ocupamos de todo: el diseño por sectores, la cañería, las válvulas, la bomba si hace falta y la programación final. La cotización es gratuita.",
     ],
     secciones: [
       {

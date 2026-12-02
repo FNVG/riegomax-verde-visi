@@ -20,6 +20,7 @@ import blogSectoresSolSombra from "../assets/blog/jardin-con-sectores-de-sol-y-s
 import blogInstalacionAspersor from "../assets/blog/instalacion-de-aspersor-emergente.jpg";
 import blogUnionCanos from "../assets/blog/union-de-canos-de-riego.jpg";
 import blogReflectorLed from "../assets/blog/reflector-led-de-exterior.jpg";
+import { articuloPrecioRiego } from "./articulos/cuanto-cuesta-instalar-riego-automatico";
 
 /**
  * Artículos del blog de Riegomax.
@@ -68,6 +69,9 @@ export type Articulo = {
 };
 
 export const articulos: Articulo[] = [
+  // Precio del riego automático (pasos 3 y 4 del SEO): está en su propio archivo por su largo
+  articuloPrecioRiego,
+
   // ═════════════════════════ ARTÍCULOS SOBRE LOS DEMÁS SERVICIOS ═════════════════════════
 
   // ─────────────────────────────────────────────────────────────  Césped sintético

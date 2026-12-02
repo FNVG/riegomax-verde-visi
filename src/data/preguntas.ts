@@ -17,6 +17,12 @@ export type Pregunta = {
 export const preguntasFrecuentes: Record<string, Pregunta[]> = {
   "sistemas-de-riego": [
     {
+      pregunta: "¿Cuánto cuesta instalar un riego automático?",
+      respuesta:
+        "No hay un precio fijo: depende del tamaño del jardín, de la cantidad de sectores, de si se riega con aspersores o con goteo y de la presión de agua. La cotización es gratuita: con los datos de tu jardín te pasamos un presupuesto detallado.",
+      enlace: { texto: "Qué define el precio del riego automático", href: "/blog/cuanto-cuesta-instalar-riego-automatico" },
+    },
+    {
       pregunta: "¿Cuánto tiempo se debe poner el riego automático?",
       respuesta:
         "Depende del tipo de riego y de la época. Los aspersores del césped riegan pocos minutos por sector; el goteo necesita bastante más tiempo, porque larga el agua de a poco. En verano se riega más que en invierno, y conviene regar menos veces pero más profundo, temprano a la mañana.",

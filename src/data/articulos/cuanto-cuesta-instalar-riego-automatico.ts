@@ -1,55 +1,52 @@
 import type { Articulo } from "../blog";
 
 /**
- * BORRADOR · Paso 4 del SEO (escribir y optimizar mientras se escribe).
+ * Artículo «¿Cuánto cuesta instalar riego automático?» (pasos 3 y 4 del SEO).
  *
- * Artículo «¿Cuánto cuesta instalar riego automático?», escrito desde el brief del paso 3.
- * Este archivo NO se importa en ningún lado, así que no se publica: todavía tiene lugares
- * marcados con ⟦DUEÑO: …⟧ que hay que completar con datos reales de Riegomax.
+ * Responde las búsquedas de precio del paso 1 («riego automático precio», «cuánto cuesta un
+ * sistema de riego automático para jardín», «precio m2»). El dueño prefiere no publicar
+ * precios porque varían mucho según cada jardín, así que el artículo explica qué define el
+ * precio y ofrece la cotización gratuita como paso siguiente.
  *
- * Para publicarlo:
- *  1. Reemplazar cada ⟦DUEÑO: …⟧ (buscar "⟦" en el archivo: no tiene que quedar ninguno).
- *  2. Agregar 2 o 3 fotos reales de los trabajos de ejemplo (bloques "imagen").
- *  3. Mover el objeto al principio de `articulos` en src/data/blog.ts y sumar la URL al sitemap.
- *  4. Agregar los enlaces entrantes del paso 5 (página de riego, preguntas frecuentes, etc.).
+ * Está en su propio archivo por su largo; se suma a la lista en src/data/blog.ts.
  */
 export const articuloPrecioRiego: Articulo = {
   slug: "cuanto-cuesta-instalar-riego-automatico",
   titulo: "¿Cuánto cuesta instalar riego automático?",
-  seoTitle: "Cuánto cuesta instalar riego automático en 2026 | Riegomax",
+  seoTitle: "Precio del riego automático: qué lo define | Riegomax",
   seoDescription:
-    "Qué incluye el precio de un sistema de riego automático, qué lo hace subir o bajar y ejemplos de jardines en zona oeste. Actualizado a ⟦DUEÑO: mes⟧ de 2026.",
+    "Qué hace subir o bajar el precio de un riego automático, qué tiene que incluir el presupuesto y cómo compararlo. En zona oeste, la cotización es gratis.",
   palabrasClave: [
     "riego automático precio",
     "cuánto cuesta un sistema de riego automático",
     "instalación riego automático precio",
     "riego automático precio m2",
-    "precio sistema de riego para jardín",
+    "presupuesto riego automático",
   ],
   categoria: "Guías",
-  fecha: "5 Diciembre 2026",
-  lectura: "7 min lectura",
+  fecha: "2 Diciembre 2026",
+  lectura: "6 min lectura",
   descripcion:
-    "Cuánto cuesta hoy un sistema de riego automático en zona oeste, qué incluye el precio, qué lo hace subir o bajar y ejemplos de jardines reales.",
+    "Qué define el precio de un sistema de riego automático, qué tiene que incluir el presupuesto y cómo pedir una cotización gratuita.",
   intro:
-    "Si estás pensando en poner riego automático antes del verano, lo primero que querés saber es cuánto sale. La respuesta honesta es que depende del jardín, pero no es un misterio: el precio sale de unos pocos datos que se pueden medir. Acá te contamos cuánto cuesta hoy instalar un sistema de riego en Moreno y la zona oeste, qué tiene que incluir y qué lo hace subir o bajar, para que puedas comparar presupuestos con criterio.",
+    "Si estás pensando en poner riego automático antes del verano, lo primero que querés saber es cuánto sale. La respuesta honesta es que no hay un precio fijo: dos jardines del mismo tamaño pueden tener presupuestos muy distintos. Pero el precio no es un misterio, sale de unos pocos datos que se pueden medir. Acá te contamos cuáles son, qué tiene que incluir un presupuesto y cómo pedir el tuyo sin cargo.",
   contenido: [
-    // 1 · Respuesta corta arriba: es lo que busca la gente y lo que Google puede mostrar como fragmento destacado
-    { tipo: "h2", texto: "Cuánto cuesta, en pocas palabras", id: "respuesta-corta" },
+    // Respuesta corta arriba: por qué no hay un número único y cuál es el paso siguiente
+    { tipo: "h2", texto: "Por qué no hay un precio fijo", id: "respuesta-corta" },
     {
       tipo: "parrafo",
       texto:
-        "A ⟦DUEÑO: mes⟧ de 2026, instalar un sistema de riego automático en el jardín de una casa de la zona oeste cuesta entre ⟦DUEÑO: precio mínimo⟧ y ⟦DUEÑO: precio máximo⟧, con materiales, mano de obra y programador incluidos. Un jardín chico, con césped y un par de canteros, queda cerca del mínimo. Uno grande, con varios sectores o que necesita bomba, se acerca al máximo.",
+        "El precio de un riego automático depende de la superficie del jardín, de cuántos sectores hacen falta, de si se riega con aspersores, con goteo o con los dos, y de la presión de agua de tu casa. Por eso cualquier número que se dé sin conocer el jardín es una estimación que después puede cambiar bastante.",
     },
     {
       tipo: "destacado",
       variante: "consejo",
-      titulo: "Por qué hace falta una visita",
+      titulo: "La cotización es gratis",
       texto:
-        "Sin medir el jardín y la presión de agua, cualquier precio es una estimación. La visita para el presupuesto ⟦DUEÑO: es sin cargo / cuesta $…⟧ y en ella te proponemos el diseño por sectores.",
+        "En Riegomax la cotización no tiene costo ni compromiso: con los datos de tu jardín te pasamos un presupuesto con el diseño por sectores, para que sepas exactamente qué incluye.",
     },
 
-    // 2 · Qué incluye: sirve para comparar presupuestos (la duda principal de quien busca el precio)
+    // Qué incluye: la duda principal de quien compara presupuestos
     { tipo: "h2", texto: "Qué incluye el precio de un riego automático", id: "que-incluye" },
     {
       tipo: "parrafo",
@@ -73,12 +70,11 @@ export const articuloPrecioRiego: Articulo = {
         "Al comparar precios, fijate que estén todos los puntos. A veces un presupuesto más barato deja afuera el programador, la reposición del pasto o la prueba final, y la diferencia aparece después.",
     },
 
-    // 3 · Factores: responde «qué hace variar el precio» y explica por qué no hay un número único
+    // Factores: explica de dónde sale el precio
     { tipo: "h2", texto: "Qué hace subir o bajar el precio", id: "factores" },
     {
       tipo: "parrafo",
-      texto:
-        "Dos jardines del mismo tamaño pueden tener presupuestos muy distintos. Estos son los factores que más pesan:",
+      texto: "Estos son los factores que más pesan en el presupuesto de un riego automático:",
     },
     {
       tipo: "tabla",
@@ -109,32 +105,27 @@ export const articuloPrecioRiego: Articulo = {
       ],
     },
 
-    // 4 · Ejemplos reales: el aporte propio que no tienen la competencia ni la IA
-    { tipo: "h2", texto: "Ejemplos: dónde entra tu jardín", id: "ejemplos" },
-    {
-      tipo: "parrafo",
-      texto:
-        "Estos son trabajos reales que hicimos en ⟦DUEÑO: localidades⟧. Te sirven para ubicar tu caso; el precio final sale de la visita.",
-    },
+    // Tipos de jardín: ayuda a ubicarse sin dar números
+    { tipo: "h2", texto: "Jardín chico, mediano o grande: qué pesa más", id: "tipos-de-jardin" },
     {
       tipo: "tabla",
-      encabezados: ["Jardín", "Superficie", "Sectores", "Sistema", "Precio aproximado"],
+      encabezados: ["Jardín", "Cómo suele ser", "Lo que más pesa en el precio"],
       filas: [
-        ["Chico", "⟦DUEÑO⟧ m²", "⟦DUEÑO⟧", "Césped con aspersores y un cantero con goteo", "⟦DUEÑO⟧"],
-        ["Mediano", "⟦DUEÑO⟧ m²", "⟦DUEÑO⟧", "Césped, canteros y cerco vivo", "⟦DUEÑO⟧"],
-        ["Grande o con bomba", "⟦DUEÑO⟧ m²", "⟦DUEÑO⟧", "Varios sectores, bomba y tablero", "⟦DUEÑO⟧"],
+        ["Chico", "Césped y uno o dos canteros", "El programador y las válvulas: son la base de cualquier sistema, aunque el jardín sea chico."],
+        ["Mediano", "Césped, canteros y cerco vivo", "La cantidad de sectores y la combinación de aspersión y goteo."],
+        ["Grande o con poca presión", "Varios sectores, a veces con bomba", "La bomba, el tablero eléctrico y los metros de zanja."],
       ],
     },
 
-    // 5 · Precio por m²: búsqueda real del paso 1 («riego automático precio m2»)
+    // Precio por m²: búsqueda real del paso 1
     { tipo: "h2", texto: "¿Conviene calcular el riego por metro cuadrado?", id: "precio-m2" },
     {
       tipo: "parrafo",
       texto:
-        "Mucha gente busca el precio del riego automático por m², y como referencia sirve: ⟦DUEÑO: precio de referencia por m², o borrar esta frase⟧. Pero puede engañar. Un jardín de 100 m² con forma irregular, muchos canteros y poca presión puede costar más que uno de 200 m² rectangular y de puro césped. Lo que define el precio no es solo la superficie, sino cuántos sectores y cuántos aspersores hacen falta para regar parejo.",
+        "Mucha gente busca el precio del riego automático por m², pero ese número engaña. Un jardín de 100 m² con forma irregular, muchos canteros y poca presión puede costar más que uno de 200 m² rectangular y de puro césped. Lo que define el precio no es solo la superficie, sino cuántos sectores y cuántos aspersores hacen falta para regar parejo. Por eso preferimos cotizar cada jardín.",
     },
 
-    // 6 · Kit o profesional: responde a quien compara con los kits de ferretería
+    // Kit o profesional: responde a quien compara con los kits de ferretería
     { tipo: "h2", texto: "Kit de ferretería o instalación profesional", id: "kit-o-profesional" },
     {
       tipo: "parrafo",
@@ -145,10 +136,11 @@ export const articuloPrecioRiego: Articulo = {
       tipo: "destacado",
       variante: "advertencia",
       titulo: "Lo barato que sale caro",
-      texto: "⟦DUEÑO: el error más caro que vieron en un riego mal instalado y cuánto costó arreglarlo⟧",
+      texto:
+        "Corregir un riego mal diseñado, moviendo aspersores, sumando sectores o cambiando cañerías ya enterradas, suele costar más que haberlo diseñado bien desde el principio.",
     },
 
-    // 7 · Costo de mantenerlo: completa la decisión de compra
+    // Costo de mantenerlo: completa la decisión de compra
     { tipo: "h2", texto: "Cuánto cuesta mantener el riego", id: "mantenimiento" },
     {
       tipo: "parrafo",
@@ -158,10 +150,10 @@ export const articuloPrecioRiego: Articulo = {
     {
       tipo: "parrafo",
       texto:
-        "Lo que sí conviene es una revisión al empezar la temporada: limpiar los filtros, revisar que todos los aspersores suban y giren, y ajustar los tiempos del programador para el verano. ⟦DUEÑO: precio de una revisión, o borrar esta frase⟧.",
+        "Lo que sí conviene es una revisión al empezar la temporada: limpiar los filtros, revisar que todos los aspersores suban y giren, y ajustar los tiempos del programador para el verano.",
     },
 
-    // 8 · Cómo pedir un presupuesto: llamado a la acción natural para quien está por contratar
+    // Cómo pedir un presupuesto: paso siguiente para quien está por contratar
     { tipo: "h2", texto: "Cómo pedir un presupuesto que se pueda comparar", id: "presupuesto" },
     {
       tipo: "parrafo",
@@ -175,18 +167,24 @@ export const articuloPrecioRiego: Articulo = {
         "Si incluye la reposición del césped.",
         "Si hace falta bomba o tablero eléctrico, y si están incluidos.",
         "Cuántos días lleva la instalación.",
-        "Qué garantía tiene y qué pasa si un sector queda seco después de instalado.",
+        "Qué pasa si un sector queda seco después de instalado.",
       ],
     },
+    {
+      tipo: "parrafo",
+      texto:
+        "Con esa misma lista podés pedirnos la cotización: es gratuita y te sirve para comparar con cualquier otro presupuesto.",
+    },
 
-    // 9 · Preguntas frecuentes: dudas antes de contratar, distintas de las de la página de servicio
+    // Preguntas frecuentes: dudas antes de contratar, distintas de las de la página de servicio
     { tipo: "h2", texto: "Preguntas frecuentes", id: "preguntas" },
-    { tipo: "h3", texto: "¿La visita para el presupuesto se cobra?" },
-    { tipo: "parrafo", texto: "⟦DUEÑO: sí o no, y cuánto⟧" },
+    { tipo: "h3", texto: "¿La cotización se cobra?" },
+    { tipo: "parrafo", texto: "No. La cotización es gratuita y sin compromiso." },
     { tipo: "h3", texto: "¿Cuántos días lleva la instalación?" },
     {
       tipo: "parrafo",
-      texto: "Un jardín de casa típico lleva ⟦DUEÑO⟧ días. Los jardines grandes o con bomba pueden llevar algunos días más.",
+      texto:
+        "Depende del tamaño del jardín y de la cantidad de sectores. Los jardines grandes o que necesitan bomba llevan más tiempo que un jardín chico de puro césped.",
     },
     { tipo: "h3", texto: "¿Se puede instalar por etapas?" },
     {
@@ -200,8 +198,6 @@ export const articuloPrecioRiego: Articulo = {
       texto:
         "Las zanjas son angostas y el pasto se levanta con cuidado para volver a colocarlo al final. Con riego se recupera rápido, sobre todo en primavera y verano.",
     },
-    { tipo: "h3", texto: "¿El riego automático tiene garantía?" },
-    { tipo: "parrafo", texto: "⟦DUEÑO: qué cubre la garantía y por cuánto tiempo⟧" },
     { tipo: "h3", texto: "¿Aumenta mucho la boleta del agua?" },
     {
       tipo: "parrafo",
@@ -214,8 +210,8 @@ export const articuloPrecioRiego: Articulo = {
       titulo: "Para seguir",
       items: [
         {
-          texto: "Pedí presupuesto para tu sistema de riego automático",
-          detalle: "Diseño por sectores, instalación y programación en Moreno y zona oeste.",
+          texto: "Instalación de sistemas de riego automático",
+          detalle: "Diseño por sectores, instalación y programación en Moreno y zona oeste. Cotización gratuita.",
           href: "/servicios/sistemas-de-riego",
         },
         {
